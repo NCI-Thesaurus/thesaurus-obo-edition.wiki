@@ -1,5 +1,5 @@
 The NCIt is modified in several ways to produce the OBO Library edition. Many of the changes aim to align with the 
-[OBO Foundry Identifier Policy](http://obofoundry.org/id-policy.html).
+[OBO Foundry Identifier Policy](http://obofoundry.org/id-policy.html). The OBO edition is produced via a [Makefile](https://github.com/NCI-Thesaurus/thesaurus-obo-edition/blob/master/src/ontology/Makefile).
 
 ### Ontology IRI
 The ontology adopts a conventional OBO-style [ontology IRI](https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Ontology_IRI_and_Version_IRI): `http://purl.obolibrary.org/obo/ncit.owl`
@@ -18,3 +18,8 @@ Each term is additionally linked to its NCIt code via the `code` annotation prop
 ```turtle
 NCIT:C3208 NCIT:NHC0 "C3208" .
 ```
+
+### Annotation property substitutions
+Some annotation properties are replaced by their OBO counterparts:
+- DEFINITION (NCIT:P97) => [IAO:0000115](http://purl.obolibrary.org/obo/IAO_0000115)
+- FULL_SYN (NCIT:P90) => oboInOwl:hasExactSynonym
