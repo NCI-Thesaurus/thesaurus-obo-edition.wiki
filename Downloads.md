@@ -6,6 +6,6 @@ https://stars.renci.org/var/NCIt/ncit.owl
 The OBO transformation pipeline is under active development, so the ontology content may be in flux for the time being.
 
 ## SPARQL endpoint
-The ontology as well as some accessory RDF graphs are queryable via this SPARQL endpoint: https://stars-app.renci.org/ncitgraph/sparql
+The ontology as well as some accessory RDF graphs are queryable via this SPARQL endpoint: `https://stars-app.renci.org/ncitgraph/sparql`
 
 More information about the SPARQL endpoint is available on its wiki page. 
