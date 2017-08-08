@@ -1,0 +1,1 @@
+_Info about SPARQL endpoint._
