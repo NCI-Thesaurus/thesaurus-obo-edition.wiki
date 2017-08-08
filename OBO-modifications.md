@@ -7,3 +7,12 @@ The ontology adopts a conventional OBO-style [ontology IRI](https://www.w3.org/T
 The ontology version IRI incorporates the release ID of the corresponding main NCIt release (e.g. "17.06d"): `http://purl.obolibrary.org/obo/ncit/releases/17.06d/ncit.owl`
 
 ### Term IRIs
+IRIs for classes and properties incorporate the NCIt term code into an OBO format:
+- Lymphoma: `http://purl.obolibrary.org/obo/NCIT_C3208`
+- Disease_Has_Associated_Anatomic_Site: `http://purl.obolibrary.org/obo/NCIT_R100`
+
+Each term is additionally linked to its NCIt code via the `code` annotation property (`http://purl.obolibrary.org/obo/NCIT_NHC0`):
+
+```turtle
+NCIT:C3208 NCIT:NHC0 "C3208"
+```
