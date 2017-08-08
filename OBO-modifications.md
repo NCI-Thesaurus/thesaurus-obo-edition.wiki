@@ -14,5 +14,5 @@ IRIs for classes and properties incorporate the NCIt term code into an OBO forma
 Each term is additionally linked to its NCIt code via the `code` annotation property (`http://purl.obolibrary.org/obo/NCIT_NHC0`):
 
 ```turtle
-NCIT:C3208 NCIT:NHC0 "C3208"
+NCIT:C3208 NCIT:NHC0 "C3208" .
 ```
