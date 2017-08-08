@@ -11,6 +11,8 @@ IRIs for classes and properties incorporate the NCIt term code into an OBO forma
 - Lymphoma: `http://purl.obolibrary.org/obo/NCIT_C3208`
 - Disease_Has_Associated_Anatomic_Site: `http://purl.obolibrary.org/obo/NCIT_R100`
 
+Within OBO convention these IRIs can be shortened as `NCIT:C3208` and `NCIT:R100`.
+
 Each term is additionally linked to its NCIt code via the `code` annotation property (`http://purl.obolibrary.org/obo/NCIT_NHC0`):
 
 ```turtle
