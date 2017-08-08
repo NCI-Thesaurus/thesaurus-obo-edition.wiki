@@ -10,3 +10,4 @@ The data in the triplestore are organized into multiple named graphs.
 
 ### Property relationships
 `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
+_This IRI will be changing_
