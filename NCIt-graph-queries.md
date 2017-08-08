@@ -9,4 +9,4 @@ The data in the triplestore are organized into multiple named graphs.
 `http://purl.obolibrary.org/obo/ncit.owl`
 
 ### Property relationships
-`https://stars-app.renci.org/ncitgraph/#explore:kb:<http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
+`http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
