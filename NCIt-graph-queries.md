@@ -32,5 +32,10 @@ Thus this RDF graph is not "valid OWL", but instead provides a simplified view o
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R100>
 PREFIX Bone_Marrow: <http://purl.obolibrary.org/obo/NCIT_C12431>
-SELECT * WHERE { ?disease rdfs:subClassOf*/Disease_Has_Associated_Anatomic_Site: Bone_Marrow: . }
+SELECT * WHERE { 
+  ?disease rdfs:subClassOf*/Disease_Has_Associated_Anatomic_Site: Bone_Marrow: . 
+  ?disease rdfs:label ?label .
+}
 ```
+
+You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/rkzNvyKwZ).
