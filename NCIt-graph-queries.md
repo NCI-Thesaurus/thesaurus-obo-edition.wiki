@@ -8,6 +8,8 @@ The data in the triplestore are organized into multiple named graphs.
 ### Main ontology
 **IRI:** `http://purl.obolibrary.org/obo/ncit.owl`
 
+This is simply the RDF serialization of the ontology OWL file.
+
 ### Property relationships
 **IRI:** `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
 _This IRI will be changing_
