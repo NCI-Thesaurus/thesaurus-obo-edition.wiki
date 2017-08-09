@@ -6,10 +6,10 @@ Alternatively the SPARQL endpoint (`https://stars-app.renci.org/ncitgraph/sparql
 The data in the triplestore are organized into multiple named graphs.
 
 ### Main ontology
-`http://purl.obolibrary.org/obo/ncit.owl`
+**IRI:** `http://purl.obolibrary.org/obo/ncit.owl`
 
 ### Property relationships
-`http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
+**IRI:** `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
 _This IRI will be changing_
 
 This graph includes "direct" property relationships between classes, for convenient graph queries of domain-specific relationships. For example, in the RDF serialization of OWL, the axiom `Bone_Marrow_Disorder SubClassOf (Disease_Has_Associated_Anatomic_Site some Bone_Marrow)` is translated into 4 RDF triples:
