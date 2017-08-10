@@ -1,7 +1,7 @@
 ## Main ontology 
-The NCIt OBO Library edition is available from this temporary URL (PURL forthcoming):
+The NCIt OBO Library edition is available from its ontology IRI:
 
-https://stars.renci.org/var/NCIt/ncit.owl
+http://purl.obolibrary.org/obo/ncit.owl
 
 The [[OBO transformation pipeline|OBO modifications]] is under active development, so the ontology content may be in flux for the time being.
 
