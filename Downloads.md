@@ -3,6 +3,8 @@ The NCIt OBO Library edition is available from its ontology IRI:
 
 http://purl.obolibrary.org/obo/ncit.owl
 
+http://purl.obolibrary.org/obo/ncit.obo
+
 The [[OBO transformation pipeline|OBO modifications]] is under active development, so the ontology content may be in flux for the time being.
 
 ## SPARQL endpoint
