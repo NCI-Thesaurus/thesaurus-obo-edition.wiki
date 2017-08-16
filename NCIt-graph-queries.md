@@ -40,6 +40,6 @@ SELECT * WHERE {
 }
 ```
 
-You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/rkzNvyKwZ) via YASGUI.
+You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/SkbRVEGOW) via YASGUI.
 
 In `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph`, only "non-redundant" property links are included: i.e. a link between two classes `x` and `y` is valid for all the subclasses of `x` and all the superclasses of `y`.
