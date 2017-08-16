@@ -39,4 +39,4 @@ SELECT * WHERE {
 }
 ```
 
-You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/rkzNvyKwZ).
+You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/rkzNvyKwZ) via YASGUI.
