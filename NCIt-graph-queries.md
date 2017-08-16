@@ -11,8 +11,7 @@ The data in the triplestore are organized into multiple named graphs.
 This is simply the RDF serialization of the ontology OWL file.
 
 ### Property relationships
-**IRI:** `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/expressions`
-_This IRI will be changing_
+**IRI:** `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph`
 
 This graph includes "direct" property relationships between classes, for convenient graph queries of domain-specific relationships. For example, in the RDF serialization of OWL, the axiom `Bone_Marrow_Disorder SubClassOf (Disease_Has_Associated_Anatomic_Site some Bone_Marrow)` is translated into 4 RDF triples:
 
