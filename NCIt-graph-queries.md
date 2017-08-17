@@ -34,12 +34,28 @@ Thus these RDF graphs are not "valid OWL", but instead provide a simplified view
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R100>
 PREFIX Bone_Marrow: <http://purl.obolibrary.org/obo/NCIT_C12431>
-SELECT * WHERE { 
+SELECT DISTINCT ?disease ?label 
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph-redundant>
+WHERE { 
   ?disease Disease_Has_Associated_Anatomic_Site: Bone_Marrow: . 
   ?disease rdfs:label ?label .
 }
 ```
 
-You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/SkbRVEGOW) via YASGUI.
+You can run that query on the [NCIt Blazegraph database](http://yasgui.org/short/HJsE17mdW) via YASGUI.
 
-In `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph`, only "non-redundant" property links are included: i.e. a link between two classes `x` and `y` is valid for all the subclasses of `x` and all the superclasses of `y`.
+In `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph`, only "non-redundant" property links are included: i.e. a link between two classes `x` and `y` is valid for all the subclasses of `x` and all the superclasses of `y`. So the same query using the non-redundant graph would need to be [like this](http://yasgui.org/short/H1TY1Xm_-):
+
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R100>
+PREFIX Bone_Marrow: <http://purl.obolibrary.org/obo/NCIT_C12431>
+SELECT DISTINCT ?disease ?label
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph>
+WHERE { 
+  ?disease rdfs:subClassOf*/Disease_Has_Associated_Anatomic_Site:/rdfs:subClassOf* Bone_Marrow: . 
+  ?disease rdfs:label ?label .
+}
+```
