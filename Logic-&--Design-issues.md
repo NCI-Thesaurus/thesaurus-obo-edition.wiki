@@ -8,3 +8,5 @@ Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Ade
 `Disease_Excludes_Abnormal_Cell some 'Malignant Squamous Cell'` implies `Disease_Excludes_Abnormal_Cell some 'Malignant Epithelial Cell'`, since `'Malignant Squamous Cell'` is a subclass of `'Malignant Epithelial Cell'`.
 
 However, `Disease_Has_Abnormal_Cell some 'Adenocarcinoma Cell'` implies `Disease_Has_Abnormal_Cell some 'Malignant Epithelial Cell'`.
+
+The consequences of this design can be seen in [this graphstore query](http://yasgui.org/short/rkFIfy9u-) for disease which both *have* and *exclude* `Malignant Epithelial Cell`.
