@@ -10,3 +10,11 @@ Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Ade
 However, `Disease_Has_Abnormal_Cell some 'Adenocarcinoma Cell'` implies `Disease_Has_Abnormal_Cell some 'Malignant Epithelial Cell'`.
 
 The consequences of this design can be seen in [this graphstore query](http://yasgui.org/short/rkFIfy9u-) for diseases which both *have* and *exclude* `Malignant Epithelial Cell`.
+
+### Solution
+
+It would be more logically consistent to use the "positive" properties within negations, as in this possible definition for `Adenocarcinoma`:
+
+```
+Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Adenocarcinoma Cell') and (not (Disease_Has_Abnormal_Cell some 'Malignant Squamous Cell'))
+```
