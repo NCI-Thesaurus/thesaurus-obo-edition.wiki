@@ -9,12 +9,19 @@ Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Ade
 
 However, `Disease_Has_Abnormal_Cell some 'Adenocarcinoma Cell'` implies `Disease_Has_Abnormal_Cell some 'Malignant Epithelial Cell'`.
 
-The consequences of this design can be seen in [this graphstore query](http://yasgui.org/short/rkFIfy9u-) for diseases which both *have* and *exclude* `Malignant Epithelial Cell`.
+The consequences of this design can be seen in [this graphstore query](http://yasgui.org/short/rkFIfy9u-) for diseases which both *have* and *exclude* `Malignant Epithelial Cell`. The classification hierarchy produced by "excludes" relations is the inverse of the desired hierarchy.
 
-### Solution
+### Possible approach
 
-It would be more logically consistent to use the "positive" properties within negations, as in this possible definition for `Adenocarcinoma`:
+It would be more logically consistent to replace "excludes" properties with the corresponding "positive" properties within negations, as in this possible definition for `Adenocarcinoma`:
 
 ```
 Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Adenocarcinoma Cell') and (not (Disease_Has_Abnormal_Cell some 'Malignant Squamous Cell'))
 ```
+
+The downside to this is that these expressions are not supported by OWL EL and so couldn't be classified using ELK (NCIt is too large for more expressive OWL reasoners). Disjointness axioms, which are supported by ELK, could be added:
+
+```
+Adenocarcinoma DisjointWith (Disease_Has_Abnormal_Cell some 'Malignant Squamous Cell')
+```
+ While these wouldn't support classification, they would provide some desired logical constraints.
