@@ -7,6 +7,20 @@ http://purl.obolibrary.org/obo/ncit.obo
 
 The [[OBO transformation pipeline|OBO modifications]] is under active development, so the ontology content may be in flux for the time being.
 
+## NCIt Plus
+This version replaces NCIt terms with direct references to terms from other domain-specific OBO Library ontologies (e.g. cell types, cellular components, anatomy). The current release incorporates [CL](http://purl.obolibrary.org/obo/cl.owl).
+
+http://purl.obolibrary.org/obo/ncit/ncit-plus.owl
+
+## Subsets
+
+*Forthcoming*
+
+## Bridge axioms
+Bridging ontologies consist of OWL axioms that connect NCIt to another ontology.
+
+http://purl.obolibrary.org/obo/ncit/ncit-bridge-to-cl.owl
+
 ## SPARQL endpoint
 The ontology as well as some accessory RDF graphs are queryable via this SPARQL endpoint: `https://stars-app.renci.org/ncitgraph/sparql`
 
