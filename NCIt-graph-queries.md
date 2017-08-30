@@ -28,7 +28,7 @@ In these graphs these relationships are represented by a single triple:
 Bone_Marrow_Disorder Disease_Has_Associated_Anatomic_Site Bone_Marrow .
 ```
 
-Thus these RDF graphs are not "valid OWL", but instead provide a simplified view of existential property restrictions; some property characteristics, in particular `InverseOf`, are no longer applicable. Relationships in these graphs are not a direct transformation of property restrictions found in the ontology; rather all possible property restrictions are queried using the ELK reasoner and thus SPARQL queries such as the following should provide "complete" results (with regard to ELK's capabilities):
+Thus these RDF graphs are not "valid OWL", but instead provide a simplified view of existential property restrictions; some property characteristics, in particular `InverseOf`, are no longer applicable. Relationships in these graphs are not a structural transformation of property restrictions found in the ontology; rather all possible property restrictions are queried using the ELK reasoner and thus SPARQL queries such as the following should provide "complete" results (with regard to ELK's capabilities):
 
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
