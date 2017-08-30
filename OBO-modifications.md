@@ -4,7 +4,13 @@ The NCIt is modified in several ways to produce the OBO Library edition. Many of
 ### Ontology IRI
 The ontology adopts a conventional OBO-style [ontology IRI](https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Ontology_IRI_and_Version_IRI): `http://purl.obolibrary.org/obo/ncit.owl`
 
-The ontology version IRI incorporates the release ID of the corresponding main NCIt release (e.g. "17.06d"): `http://purl.obolibrary.org/obo/ncit/releases/17.06d/ncit.owl`
+The ontology version IRI incorporates the release date; multiple dated releases may have been derived from the same standard NCIt release: `http://purl.obolibrary.org/obo/ncit/releases/2017-08-29/ncit.owl`
+
+The standard NCIt release version remains in the `owl:versionInfo` property:
+
+```turtle
+<http://purl.obolibrary.org/obo/ncit.owl> owl:versionInfo "17.06d" .
+```
 
 ### Term IRIs
 IRIs for classes and properties incorporate the NCIt term code into an OBO format:
