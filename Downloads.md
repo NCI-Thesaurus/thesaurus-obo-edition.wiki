@@ -17,7 +17,7 @@ http://purl.obolibrary.org/obo/ncit/ncit-plus.owl
 *Forthcoming*
 
 ## Bridge axioms
-Bridging ontologies consist of OWL axioms that connect NCIt to another ontology.
+Bridging ontologies consist of OWL axioms that connect NCIt to another ontology (typically through equivalence axioms).
 
 http://purl.obolibrary.org/obo/ncit/ncit-bridge-to-cl.owl
 
