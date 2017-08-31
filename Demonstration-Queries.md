@@ -1,4 +1,60 @@
 This resource can be mined for interesting knowledge. Below are some examples, click on a question to run it in YASGUI:
+## Find disease associations
+### [What disease is associated with Lymphedema?](http://yasgui.org/short/BydEBxIKb)
+```sparql
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix lymphedema: <http://purl.obolibrary.org/obo/NCIT_C3207>
+prefix DiseaseHasAssociatedDisease: <http://purl.obolibrary.org/obo/NCIT_R126>
+select distinct ?disease ?disease_label where {
+?disease rdfs:subClassOf* /DiseaseHasAssociatedDisease: lymphedema: .
+?disease rdfs:label ?disease_label .
+}
+```
+## Find diseases related to a particular anatomic site
+
+### [What disease have the reproductive system as the primary anatomic site?](http://yasgui.org/short/HJ75HgIFZ)
+```sparql
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix repro: <http://purl.obolibrary.org/obo/NCIT_C12841>
+prefix HasPrimaryAnatomicSite: <http://purl.obolibrary.org/obo/NCIT_R101>
+select distinct ?disease ?disease_label where {
+?disease rdfs:subClassOf* /HasPrimaryAnatomicSite: repro: .
+?disease rdfs:label ?disease_label .
+}
+```
+
+### [What diseases have the primary anatomic site of the lung?](http://yasgui.org/short/rki2BgLYW)
+```sparql
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix lung: <http://purl.obolibrary.org/obo/NCIT_C12468>
+prefix HasPrimaryAnatomicSite: <http://purl.obolibrary.org/obo/NCIT_R101>
+select distinct ?disease ?disease_label where {
+?disease rdfs:subClassOf* /HasPrimaryAnatomicSite: lung: .
+?disease rdfs:label ?disease_label .
+}
+```
+## Find procedures that target a particular anatomical site
+### [What are procedures target the colon?](http://yasgui.org/short/H1w_IxIKb)
+```sparql
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix colon: <http://purl.obolibrary.org/obo/NCIT_C12382>
+prefix ProcedureHasTarget: <http://purl.obolibrary.org/obo/NCIT_R163>
+select distinct ?procedure ?procedure_label where {
+?disease rdfs:subClassOf* /ProcedureHasTarget: colon: .
+?disease rdfs:label ?procedure_label .
+}
+```
+
+### [What are procedures target the lung?](http://yasgui.org/short/HJNqIgIKb)
+```sparql
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix lung: <http://purl.obolibrary.org/obo/NCIT_C12468>
+prefix ProcedureHasTarget: <http://purl.obolibrary.org/obo/NCIT_R163>
+select distinct ?procedure ?procedure_label where {
+?disease rdfs:subClassOf* /ProcedureHasTarget: lung: .
+?disease rdfs:label ?procedure_label .
+}
+```
 
 ## Find regimens containing specific components
 ### [What regimens include Declopramide?](http://yasgui.org/short/rkmxllIYW)
