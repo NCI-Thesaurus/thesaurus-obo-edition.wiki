@@ -8,7 +8,7 @@ http://purl.obolibrary.org/obo/ncit.obo
 The [[OBO transformation pipeline|OBO modifications]] is under active development, so the ontology content may be in flux for the time being.
 
 ## NCIt Plus
-This version replaces NCIt terms with direct references to terms from other domain-specific OBO Library ontologies (e.g. cell types, cellular components, anatomy). The current release incorporates [CL](http://purl.obolibrary.org/obo/cl.owl).
+This version replaces NCIt terms with direct references to terms from other domain-specific OBO Library ontologies (e.g. cell types, cellular components, anatomy). The current release incorporates [CL](http://obofoundry.org/ontology/cl.html) (cell types) and [Uberon](http://obofoundry.org/ontology/uberon.html) (anatomy).
 
 http://purl.obolibrary.org/obo/ncit/ncit-plus.owl
 
