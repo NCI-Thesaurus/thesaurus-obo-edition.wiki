@@ -99,7 +99,7 @@ Select distinct ?fusion ?fusion_label where {
 ?fusion rdfs:label ?fusion_label .
 }
 ```
-###[What are the genetic abnormalities in ETV6?](http://yasgui.org/short/ryMzXe8Kb)
+### [What are the genetic abnormalities in ETV6?](http://yasgui.org/short/ryMzXe8Kb)
 ```sparql
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix ETV6: <http://purl.obolibrary.org/obo/NCIT_C18312>
@@ -109,7 +109,7 @@ select distinct ?abnormality ?abnormality_label where {
 ?abnormality rdfs:label ?abnormality_label .
 }
 ```
-###[What genes are involved in non-small cell lung cancer pathways?](http://yasgui.org/short/Bknr7g8Yb)
+### [What genes are involved in non-small cell lung cancer pathways?](http://yasgui.org/short/Bknr7g8Yb)
 ```sparql
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix NSCLCPathway: <http://purl.obolibrary.org/obo/NCIT_C91445>
@@ -119,7 +119,7 @@ select distinct ?gene ?gene_label where {
 ?gene rdfs:label ?gene_label .
 }
 ```
-###[What diseases map to the HBB gene?]
+### [What diseases map to the HBB gene?](http://yasgui.org/short/BJcamlIKW)
 ```sparql
 prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 prefix HBBGene: <http://purl.obolibrary.org/obo/NCIT_C84951>
