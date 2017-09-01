@@ -2,6 +2,7 @@ A [Blazegraph](https://www.blazegraph.com) RDF triplestore is available for perf
 
 Alternatively the SPARQL endpoint (`https://stars-app.renci.org/ncitgraph/sparql`) can be used via any SPARQL tool, for example [YASGUI](http://yasgui.org/short/SkI6uyvYZ), or command-line HTTP tools (`curl` or `wget`).
 
+This page describes the organization of the triplestore. A separate page documents [[demonstration queries]].
 ## Graphs
 The data in the triplestore are organized into multiple named graphs.
 
