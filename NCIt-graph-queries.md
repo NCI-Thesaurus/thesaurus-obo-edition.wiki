@@ -57,7 +57,7 @@ WHERE {
 }
 ```
 
-You can run that query on the [NCIt Blazegraph database via YASGUI](http://yasgui.org/short/HJsE17mdW).
+You can run that query on the [NCIt Blazegraph database via YASGUI](http://yasgui.org/short/B1V5qm2tZ).
 
 In `http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl`, only "non-redundant" property links are included: i.e. a link between two classes `x` and `y` is valid for all the subclasses of `x` and all the superclasses of `y`. So the same query using the non-redundant graph would need to be [like this](http://yasgui.org/short/H1TY1Xm_-):
 
