@@ -4,16 +4,29 @@ Alternatively the SPARQL endpoint (`https://stars-app.renci.org/ncitgraph/sparql
 
 This page describes the organization of the triplestore. A separate page documents [[demonstration queries]].
 ## Graphs
-The data in the triplestore are organized into multiple named graphs.
+The data in the triplestore are organized into multiple named graphs. They are listed below, and can also [be queried](http://yasgui.org/short/HJ_oK72Yb).
 
 ### Main ontology
 **Graph IRI:** `http://purl.obolibrary.org/obo/ncit.owl`
 
 This is simply the RDF serialization of the ontology OWL file.
 
+**Graph IRI:** `http://purl.obolibrary.org/obo/ncit/ncit-plus.owl`
+
+Similarly, a graph containing the "Plus" version of the ontology with Uberon and CL terms swapped in.
+
 ### Property relationships
-**Graph IRI:** `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph`
-**Graph IRI:** `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph-redundant`
+*For main ontology:*
+
+**Graph IRI:** `http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl`
+
+**Graph IRI:** `http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl`
+
+*For "Plus" ontology:*
+
+**Graph IRI:** `http://purl.obolibrary.org/obo/ncit/ncit-plus-property-graph.ttl`
+
+**Graph IRI:** `http://purl.obolibrary.org/obo/ncit/ncit-plus-property-graph-redundant.ttl`
 
 These graphs includes "direct" property relationships between classes, for convenient graph queries of domain-specific relationships. For example, in the RDF serialization of OWL, the axiom `Bone_Marrow_Disorder SubClassOf (Disease_Has_Associated_Anatomic_Site some Bone_Marrow)` is translated into 4 RDF triples:
 
