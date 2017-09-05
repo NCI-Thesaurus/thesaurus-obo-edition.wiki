@@ -50,7 +50,7 @@ PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCI
 PREFIX Bone_Marrow: <http://purl.obolibrary.org/obo/NCIT_C12431>
 SELECT DISTINCT ?disease ?label 
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
-FROM <http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph-redundant>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE { 
   ?disease Disease_Has_Associated_Anatomic_Site: Bone_Marrow: . 
   ?disease rdfs:label ?label .
@@ -59,7 +59,7 @@ WHERE {
 
 You can run that query on the [NCIt Blazegraph database via YASGUI](http://yasgui.org/short/HJsE17mdW).
 
-In `http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph`, only "non-redundant" property links are included: i.e. a link between two classes `x` and `y` is valid for all the subclasses of `x` and all the superclasses of `y`. So the same query using the non-redundant graph would need to be [like this](http://yasgui.org/short/H1TY1Xm_-):
+In `http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl`, only "non-redundant" property links are included: i.e. a link between two classes `x` and `y` is valid for all the subclasses of `x` and all the superclasses of `y`. So the same query using the non-redundant graph would need to be [like this](http://yasgui.org/short/H1TY1Xm_-):
 
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -67,7 +67,7 @@ PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCI
 PREFIX Bone_Marrow: <http://purl.obolibrary.org/obo/NCIT_C12431>
 SELECT DISTINCT ?disease ?label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
-FROM <http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE { 
   ?disease rdfs:subClassOf*/Disease_Has_Associated_Anatomic_Site:/rdfs:subClassOf* Bone_Marrow: . 
   ?disease rdfs:label ?label .
