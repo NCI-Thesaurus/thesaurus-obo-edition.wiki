@@ -122,7 +122,7 @@ select distinct ?regimen ?regimen_label where {
 }
 ```
 ## Find a regimen specific to a disease, and that has a particular component
-### [What regimens are accepted for use with Breast Carcinoma and contain doxorubicin?](http://yasgui.org/short/SyPfuYEOb)
+### [What regimens are accepted for use with Breast Carcinoma and contain doxorubicin?](http://yasgui.org/short/rypC2mnF-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R100>
@@ -132,7 +132,7 @@ PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R17
 PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
 SELECT DISTINCT ?regimen ?label 
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
-FROM <http://github.com/NCI-Thesaurus/thesaurus-obo-edition/property-graph-redundant>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE { 
   ?regimen RegimenHasAcceptedUseForDisease: BreastCarcinoma: .
   ?regimen ChemotherapyRegimenHasComponent: Doxorubicin: .
