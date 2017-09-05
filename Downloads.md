@@ -21,6 +21,8 @@ Bridging ontologies consist of OWL axioms that connect NCIt to another ontology 
 
 http://purl.obolibrary.org/obo/ncit/ncit-bridge-to-cl.owl
 
+http://purl.obolibrary.org/obo/ncit/ncit-bridge-to-uberon.owl
+
 ## SPARQL endpoint
 The ontology as well as some accessory RDF graphs are queryable via this SPARQL endpoint: `https://stars-app.renci.org/ncitgraph/sparql`
 
