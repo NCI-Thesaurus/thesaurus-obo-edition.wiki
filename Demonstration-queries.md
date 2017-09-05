@@ -1,12 +1,15 @@
 This resource can be mined for interesting knowledge. Below are some examples, click on a question to run it in YASGUI:
 ## Find disease associations
-### [What disease is associated with Lymphedema?](http://yasgui.org/short/BydEBxIKb)
+### [What diseases are associated with Lymphedema?](http://yasgui.org/short/H1_9jX2KZ)
 ```sparql
-prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-prefix lymphedema: <http://purl.obolibrary.org/obo/NCIT_C3207>
-prefix DiseaseHasAssociatedDisease: <http://purl.obolibrary.org/obo/NCIT_R126>
-select distinct ?disease ?disease_label where {
-?disease rdfs:subClassOf* /DiseaseHasAssociatedDisease: lymphedema: .
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX lymphedema: <http://purl.obolibrary.org/obo/NCIT_C3207>
+PREFIX DiseaseHasAssociatedDisease: <http://purl.obolibrary.org/obo/NCIT_R126>
+SELECT DISTINCT ?disease ?disease_label 
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
+WHERE {
+?disease DiseaseHasAssociatedDisease: lymphedema: .
 ?disease rdfs:label ?disease_label .
 }
 ```
