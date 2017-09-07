@@ -47,4 +47,4 @@ In addition to the above modifications, the *NCIt Plus* release includes more ex
 ### Direct integration with domain-specific ontologies
 NCIt terms with mappings to concepts in other domain-specific OBO Library ontologies (e.g. cell types, cellular components, anatomy) are replaced with direct references to those terms. The NCIt term is marked as deprecated and removed from logical axioms. Currently, terms are incorporated from [Uberon](http://obofoundry.org/ontology/uberon.html) and [CL](http://obofoundry.org/ontology/cl.html).
 
-A module of definitional axioms for the incorporated external terms is extracted from the external ontologies and incorporated into the NCIt Plus release.
+Definitional axioms for the incorporated external terms are extracted from the external ontologies and incorporated into the NCIt Plus release.
