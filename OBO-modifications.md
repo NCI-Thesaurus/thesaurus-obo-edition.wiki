@@ -1,6 +1,8 @@
 The NCIt is modified in several ways to produce the OBO Library edition. Many of the changes aim to align with the 
 [OBO Foundry Identifier Policy](http://obofoundry.org/id-policy.html). The OBO edition is produced via a [Makefile](https://github.com/NCI-Thesaurus/thesaurus-obo-edition/blob/master/src/ontology/Makefile).
 
+## NCIt OBO Edition
+
 ### Ontology IRI
 The ontology adopts a conventional OBO-style [ontology IRI](https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Ontology_IRI_and_Version_IRI): `http://purl.obolibrary.org/obo/ncit.owl`
 
@@ -35,3 +37,14 @@ NCIt includes a hierarchy of classes under `NCI Thesaurus Role` with the same la
 
 ### Removal of multiple definitions
 A small number of terms have more than one value for the `definition` annotation property. This violates the expectations of the OBO format serializer. To avoid problems in these cases, one of the definitions is moved to a value for `rdfs:comment`.
+
+## NCIt Plus
+In addition to the above modifications, the *NCIt Plus* release includes more extensive axiom changes.
+
+### Ontology IRI
+`http://purl.obolibrary.org/obo/ncit/ncit-plus.owl`
+
+### Direct integration with domain-specific ontologies
+NCIt terms with mappings to concepts in other domain-specific OBO Library ontologies (e.g. cell types, cellular components, anatomy) are replaced with direct references to those terms. The NCIt term is marked as deprecated and removed from logical axioms. Currently, terms are incorporated from [Uberon](http://obofoundry.org/ontology/uberon.html) and [CL](http://obofoundry.org/ontology/cl.html).
+
+A module of definitional axioms for the incorporated external terms is extracted from the external ontologies and incorporated into the NCIt Plus release.
