@@ -12,9 +12,12 @@ This version replaces NCIt terms with direct references to terms from other doma
 
 http://purl.obolibrary.org/obo/ncit/ncit-plus.owl
 
+http://purl.obolibrary.org/obo/ncit/ncit-plus-negations.owl (converts *excludes* properties to logical negations; currently results in some unsatisfiable classes)
+
 ## Subsets
 
-*Forthcoming*
+#### OncoTree slim
+http://purl.obolibrary.org/obo/ncit/ncit-oncotree.ttl
 
 ## Bridge axioms
 Bridging ontologies consist of OWL axioms that connect NCIt to another ontology (typically through equivalence axioms).
