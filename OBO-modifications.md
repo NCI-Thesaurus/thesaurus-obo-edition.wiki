@@ -38,6 +38,9 @@ NCIt includes a hierarchy of classes under `NCI Thesaurus Role` with the same la
 ### Removal of multiple definitions
 A small number of terms have more than one value for the `definition` annotation property. This violates the expectations of the OBO format serializer. To avoid problems in these cases, one of the definitions is moved to a value for `rdfs:comment`.
 
+### Pre-reasoning
+The class hierarchy is inferred, using the ELK reasoner, and provided as asserted subclass axioms within the release file.
+
 ## NCIt Plus
 In addition to the above modifications, the *NCIt Plus* release includes more extensive axiom changes.
 
