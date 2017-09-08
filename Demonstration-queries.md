@@ -15,7 +15,7 @@ WHERE {
 ```
 ## Find diseases related to a particular anatomic site
 
-### [What disease have the reproductive system as the primary anatomic site?](http://yasgui.org/short/HJ75HgIFZ)
+### [What disease have the reproductive system as the primary anatomic site?](http://yasgui.org/short/HyOi3Ky9-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX repro: <http://purl.obolibrary.org/obo/NCIT_C12841>
@@ -29,7 +29,7 @@ WHERE {
 }
 ```
 
-### [What diseases have the primary anatomic site of the lung?](http://yasgui.org/short/rki2BgLYW)
+### [What diseases have the primary anatomic site of the lung?](http://yasgui.org/short/HyI3nFk9-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX lung: <http://purl.obolibrary.org/obo/NCIT_C12468>
@@ -43,7 +43,7 @@ WHERE {
 }
 ```
 ## Find procedures that target a particular anatomical site
-### [What are procedures target the colon?](http://yasgui.org/short/H1w_IxIKb)
+### [What are procedures target the colon?](http://yasgui.org/short/rkl03Fk9-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX colon: <http://purl.obolibrary.org/obo/NCIT_C12382>
@@ -57,7 +57,7 @@ WHERE {
 }
 ```
 
-### [What are procedures target the lung?](http://yasgui.org/short/HJNqIgIKb)
+### [What are procedures target the lung?](http://yasgui.org/short/B1M1aFk9b)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX lung: <http://purl.obolibrary.org/obo/NCIT_C12468>
@@ -72,7 +72,7 @@ WHERE {
 ```
 
 ## Find regimens containing specific components
-### [What regimens include Declopramide?](http://yasgui.org/short/rkmxllIYW)
+### [What regimens include Declopramide?](http://yasgui.org/short/H1NNaYyqW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Declopramide: <http://purl.obolibrary.org/obo/NCIT_C1772>
@@ -85,7 +85,7 @@ WHERE {
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include cisplatin?](http://yasgui.org/short/SyGtkxUtZ)
+### [What regimens include cisplatin?](http://yasgui.org/short/SyXdaKy9-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Cisplatin: <http://purl.obolibrary.org/obo/NCIT_C376>
@@ -98,7 +98,7 @@ WHERE {
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include Doxorubicin?](http://yasgui.org/short/B15XegLK-)
+### [What regimens include Doxorubicin?](http://yasgui.org/short/SJW56YJ9Z)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Doxorubicin: <http://purl.obolibrary.org/obo/NCIT_C456>
@@ -111,7 +111,7 @@ WHERE {
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include Leucovorin Calcium?](http://yasgui.org/short/ryI8exIKZ)
+### [What regimens include Leucovorin Calcium?](http://yasgui.org/short/B1mo6Fkqb)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX LeucovorinCalcium: <http://purl.obolibrary.org/obo/NCIT_C607>
@@ -124,7 +124,7 @@ WHERE {
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include Dexamethasone?](http://yasgui.org/short/r1fAee8Yb)
+### [What regimens include Dexamethasone?](http://yasgui.org/short/HyH3TFJ9-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Dexamethasone: <http://purl.obolibrary.org/obo/NCIT_C422>
@@ -138,7 +138,7 @@ WHERE {
 }
 ```
 ## Find regimens specific to a particular disease
-### [What regimens are accepted for use with Breast Carcinoma?](http://yasgui.org/short/HkQHbgLFZ)
+### [What regimens are accepted for use with Breast Carcinoma?](http://yasgui.org/short/SkhppF19b)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX BreastCancer: <http://purl.obolibrary.org/obo/NCIT_C4872>
@@ -152,7 +152,7 @@ WHERE {
 }
 ```
 ## Find a regimen specific to a disease, and that has a particular component
-### [What regimens are accepted for use with Breast Carcinoma and contain doxorubicin?](http://yasgui.org/short/rypC2mnF-)
+### [What regimens are accepted for use with Breast Carcinoma and contain doxorubicin?](http://yasgui.org/short/SyTkRt19Z)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Disease_Has_Associated_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R100>
@@ -170,7 +170,7 @@ WHERE {
 }
 ```
 ## Genetic-based queries
-### [What are the oncogenes?](http://yasgui.org/short/Byr_fxUtb)
+### [What are the oncogenes?](http://yasgui.org/short/BJD-AYk5b)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX oncogene: <http://purl.obolibrary.org/obo/NCIT_C19540>
@@ -182,7 +182,7 @@ WHERE {
 ?oncogene rdfs:label ?oncogene_label .
 }
 ```
-### [What are the gene fusions?](http://yasgui.org/short/HJ9TGg8K-)
+### [What are the gene fusions?](http://yasgui.org/short/HJ5zAFJ9Z)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX FusionGene: <http://purl.obolibrary.org/obo/NCIT_C28510>
@@ -194,7 +194,7 @@ WHERE {
 ?fusion rdfs:label ?fusion_label .
 }
 ```
-### [What are the genetic abnormalities in ETV6?](http://yasgui.org/short/ryMzXe8Kb)
+### [What are the genetic abnormalities in ETV6?](http://yasgui.org/short/S1cXAKkqW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ETV6: <http://purl.obolibrary.org/obo/NCIT_C18312>
@@ -207,7 +207,7 @@ WHERE {
 ?abnormality rdfs:label ?abnormality_label .
 }
 ```
-### [What genes are involved in non-small cell lung cancer pathways?](http://yasgui.org/short/Bknr7g8Yb)
+### [What genes are involved in non-small cell lung cancer pathways?](http://yasgui.org/short/S1K4CF1cb)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX NSCLCPathway: <http://purl.obolibrary.org/obo/NCIT_C91445>
@@ -220,7 +220,7 @@ WHERE {
 ?gene rdfs:label ?gene_label .
 }
 ```
-### [What diseases map to the HBB gene?](http://yasgui.org/short/BJcamlIKW)
+### [What diseases map to the HBB gene?](http://yasgui.org/short/BkWD0tycb)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX HBBGene: <http://purl.obolibrary.org/obo/NCIT_C84951>
