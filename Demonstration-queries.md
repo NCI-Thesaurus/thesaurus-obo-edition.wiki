@@ -15,7 +15,7 @@ WHERE {
 ```
 ## Find diseases related to a particular anatomic site
 
-### [What disease have the reproductive system as the primary anatomic site?](http://yasgui.org/short/HyOi3Ky9-)
+### [What disease have the reproductive system as the primary anatomic site?](http://yasgui.org/short/SynTWKg9Z)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX repro: <http://purl.obolibrary.org/obo/NCIT_C12841>
@@ -24,12 +24,12 @@ SELECT DISTINCT ?disease ?disease_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?disease rdfs:subClassOf* /HasPrimaryAnatomicSite: repro: .
+?disease HasPrimaryAnatomicSite: repro: .
 ?disease rdfs:label ?disease_label .
 }
 ```
 
-### [What diseases have the primary anatomic site of the lung?](http://yasgui.org/short/HyI3nFk9-)
+### [What diseases have the primary anatomic site of the lung?](http://yasgui.org/short/rkzyMKe9Z)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX lung: <http://purl.obolibrary.org/obo/NCIT_C12468>
@@ -38,12 +38,12 @@ SELECT DISTINCT ?disease ?disease_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?disease rdfs:subClassOf* /HasPrimaryAnatomicSite: lung: .
+?disease HasPrimaryAnatomicSite: lung: .
 ?disease rdfs:label ?disease_label .
 }
 ```
 ## Find procedures that target a particular anatomical site
-### [What are procedures target the colon?](http://yasgui.org/short/rkl03Fk9-)
+### [What are procedures target the colon?](http://yasgui.org/short/SkegzFxcW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX colon: <http://purl.obolibrary.org/obo/NCIT_C12382>
@@ -52,12 +52,12 @@ SELECT DISTINCT ?procedure ?procedure_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?disease rdfs:subClassOf* /ProcedureHasTarget: colon: .
+?disease ProcedureHasTarget: colon: .
 ?disease rdfs:label ?procedure_label .
 }
 ```
 
-### [What are procedures target the lung?](http://yasgui.org/short/B1M1aFk9b)
+### [What are procedures target the lung?](http://yasgui.org/short/SJxWzFl5Z)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX lung: <http://purl.obolibrary.org/obo/NCIT_C12468>
@@ -66,13 +66,13 @@ SELECT DISTINCT ?procedure ?procedure_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?disease rdfs:subClassOf* /ProcedureHasTarget: lung: .
+?disease ProcedureHasTarget: lung: .
 ?disease rdfs:label ?procedure_label .
 }
 ```
 
 ## Find regimens containing specific components
-### [What regimens include Declopramide?](http://yasgui.org/short/H1NNaYyqW)
+### [What regimens include Declopramide?](http://yasgui.org/short/r1kMzFeqW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Declopramide: <http://purl.obolibrary.org/obo/NCIT_C1772>
@@ -81,11 +81,11 @@ SELECT DISTINCT ?regimen ?regimen_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?regimen rdfs:subClassOf* /ChemotherapyRegimenHasComponent: Declopramide: .
+?regimen ChemotherapyRegimenHasComponent: Declopramide: .
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include cisplatin?](http://yasgui.org/short/SyXdaKy9-)
+### [What regimens include cisplatin?](http://yasgui.org/short/rkjfGtl5-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Cisplatin: <http://purl.obolibrary.org/obo/NCIT_C376>
@@ -94,11 +94,11 @@ SELECT DISTINCT ?regimen ?regimen_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?regimen rdfs:subClassOf* /ChemotherapyRegimenHasComponent: Cisplatin: .
+?regimen ChemotherapyRegimenHasComponent: Cisplatin: .
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include Doxorubicin?](http://yasgui.org/short/SJW56YJ9Z)
+### [What regimens include Doxorubicin?](http://yasgui.org/short/Skd7zYg5b)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Doxorubicin: <http://purl.obolibrary.org/obo/NCIT_C456>
@@ -107,11 +107,11 @@ SELECT DISTINCT ?regimen ?regimen_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?regimen rdfs:subClassOf* /ChemotherapyRegimenHasComponent: Doxorubicin: .
+?regimen ChemotherapyRegimenHasComponent: Doxorubicin: .
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include Leucovorin Calcium?](http://yasgui.org/short/B1mo6Fkqb)
+### [What regimens include Leucovorin Calcium?](http://yasgui.org/short/Bk_EfFgqZ)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX LeucovorinCalcium: <http://purl.obolibrary.org/obo/NCIT_C607>
@@ -120,11 +120,11 @@ SELECT DISTINCT ?regimen ?regimen_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?regimen rdfs:subClassOf* /ChemotherapyRegimenHasComponent: LeucovorinCalcium: .
+?regimen ChemotherapyRegimenHasComponent: LeucovorinCalcium: .
 ?regimen rdfs:label ?regimen_label .
 }
 ```
-### [What regimens include Dexamethasone?](http://yasgui.org/short/HyH3TFJ9-)
+### [What regimens include Dexamethasone?](http://yasgui.org/short/By8SzFeq-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Dexamethasone: <http://purl.obolibrary.org/obo/NCIT_C422>
@@ -133,12 +133,12 @@ SELECT DISTINCT ?regimen ?regimen_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?regimen rdfs:subClassOf* /ChemotherapyRegimenHasComponent: Dexamethasone: .
+?regimen ChemotherapyRegimenHasComponent: Dexamethasone: .
 ?regimen rdfs:label ?regimen_label .
 }
 ```
 ## Find regimens specific to a particular disease
-### [What regimens are accepted for use with Breast Carcinoma?](http://yasgui.org/short/SkhppF19b)
+### [What regimens are accepted for use with Breast Carcinoma?](http://yasgui.org/short/SkBIfYe5b)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX BreastCancer: <http://purl.obolibrary.org/obo/NCIT_C4872>
@@ -147,7 +147,7 @@ SELECT DISTINCT ?regimen ?regimen_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?regimen rdfs:subClassOf* /RegimenHasAcceptedUseForDisease: BreastCancer: .
+?regimen RegimenHasAcceptedUseForDisease: BreastCancer: .
 ?regimen rdfs:label ?regimen_label .
 }
 ```
@@ -194,7 +194,7 @@ WHERE {
 ?fusion rdfs:label ?fusion_label .
 }
 ```
-### [What are the genetic abnormalities in ETV6?](http://yasgui.org/short/S1cXAKkqW)
+### [What are the genetic abnormalities in ETV6?](http://yasgui.org/short/HytYGYg5W)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ETV6: <http://purl.obolibrary.org/obo/NCIT_C18312>
@@ -203,11 +203,11 @@ SELECT DISTINCT ?abnormality ?abnormality_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?abnormality rdfs:subClassOf* /MolecularAbnormalityInvolvesGene: ETV6: .
+?abnormality MolecularAbnormalityInvolvesGene: ETV6: .
 ?abnormality rdfs:label ?abnormality_label .
 }
 ```
-### [What genes are involved in non-small cell lung cancer pathways?](http://yasgui.org/short/S1K4CF1cb)
+### [What genes are involved in non-small cell lung cancer pathways?](http://yasgui.org/short/B1t5ztx9-)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX NSCLCPathway: <http://purl.obolibrary.org/obo/NCIT_C91445>
@@ -216,11 +216,11 @@ SELECT DISTINCT ?gene ?gene_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?gene rdfs:subClassOf* /GeneIsElementInPathway: NSCLCPathway: .
+?gene GeneIsElementInPathway: NSCLCPathway: .
 ?gene rdfs:label ?gene_label .
 }
 ```
-### [What diseases map to the HBB gene?](http://yasgui.org/short/BkWD0tycb)
+### [What diseases map to the HBB gene?](http://yasgui.org/short/BJYsztx9b)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX HBBGene: <http://purl.obolibrary.org/obo/NCIT_C84951>
@@ -229,7 +229,7 @@ SELECT DISTINCT ?disease ?disease_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE {
-?disease rdfs:subClassOf* /DiseaseMappedToGene: HBBGene: .
+?disease DiseaseMappedToGene: HBBGene: .
 ?disease rdfs:label ?disease_label .
 }
 ```
