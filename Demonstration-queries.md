@@ -277,7 +277,7 @@ WHERE {
 }
 ```
 
-###[What are the diseases that have drugs with gene targets??](http://yasgui.org/short/S1g_GNujW)
+### [What are the diseases that have drugs with gene targets??](http://yasgui.org/short/S1g_GNujW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX DiseaseClass: <http://purl.obolibrary.org/obo/NCIT_C2991>
@@ -300,7 +300,7 @@ WHERE {
 }
 ```
 
-###[What genes are targeted by drugs used to treat breast cancer?](http://yasgui.org/short/rJ7cZ4_jb)
+### [What genes are targeted by drugs used to treat breast cancer?](http://yasgui.org/short/rJ7cZ4_jb)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX BreastCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4872>
@@ -321,7 +321,7 @@ WHERE {
 }
 ```
 
-###[What genes are targeted by drugs used to treat prostate cancer?](http://yasgui.org/short/H1KJXVdsb)
+### [What genes are targeted by drugs used to treat prostate cancer?](http://yasgui.org/short/H1KJXVdsb)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
@@ -342,7 +342,7 @@ WHERE {
 }
 ```
 
-###[What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/rkcSUV_sZ)
+### [What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/rkcSUV_sZ)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
@@ -358,7 +358,7 @@ WHERE {
 }
 ```
 
-###[what chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/rJF2rN_iW)
+### [what chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/rJF2rN_iW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
