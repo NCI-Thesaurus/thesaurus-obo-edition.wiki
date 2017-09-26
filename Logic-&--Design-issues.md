@@ -7,7 +7,7 @@ For each release, the build pipeline produces a comparison of the neoplasm hiera
 'Sympathetic Paraganglioma' SubClassOf 'Neoplasm of the Diffuse Neuroendocrine System'
 ```
 
-which derives from an axiom in CL, not present in NCIt, which states:
+which ultimately derives from an axiom in CL, not present in NCIt, which states:
 
 ```
 'chromaffin cell' SubClassOf 'amine precursor uptake and decarboxylation cell'
