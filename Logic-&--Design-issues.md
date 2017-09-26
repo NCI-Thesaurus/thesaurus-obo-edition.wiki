@@ -7,6 +7,11 @@ For each release, the build pipeline produces a comparison of the neoplasm hiera
 'Sympathetic Paraganglioma' SubClassOf 'Neoplasm of the Diffuse Neuroendocrine System'
 ```
 
+which derives from an axiom in CL, not present in NCIt, which states:
+
+```
+'chromatin cell' SubClassOf 'amine precursor uptake and decarboxylation cell'
+```
 ## "Excludes" properties
 NCIt includes various object properties including the term "excludes", e.g.: `Disease_Excludes_Abnormal_Cell`, `Disease_Excludes_Primary_Anatomic_Site`. These typically (always?) have a corresponding "positive" property: `Disease_Has_Abnormal_Cell`, `Disease_Has_Primary_Anatomic_Site`. However, the use of "excludes" properties in existential property restrictions leads to unexpected logical inferences. For example `Adenocarcinoma` has this logical definition:
 
