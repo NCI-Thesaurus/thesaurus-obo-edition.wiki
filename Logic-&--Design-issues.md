@@ -45,4 +45,6 @@ Neuroblastoma SubClassOf (has_property some Malignant)
 
 This ontology can be imported into the main ontology in order to check the satisfiability of NCIt classes when these axioms are included. Testing with the ELK reasoner within Protégé (using [this release](http://purl.obolibrary.org/obo/ncit/releases/2017-09-06/ncit.owl)) reveals 3741 unsatisfiable classes. For example, here is Protégé's explanation for unsatisfiability of `Urothelial Carcinoma`:
 
+![Explanation for unsatisfiable class](https://github.com/NCI-Thesaurus/thesaurus-obo-edition/raw/master/docs/urothelial_carcinoma_explanation.png)
+
 If the neoplastic status does not hold from superclass to subclass, it may indicate that the relationship of carcinomas to neoplasms should be modeled as a *derived from* relationship rather than *is_a*.
