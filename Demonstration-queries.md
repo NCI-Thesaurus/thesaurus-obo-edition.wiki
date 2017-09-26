@@ -276,3 +276,126 @@ WHERE {
   ?gene rdfs:label ?gene_label . 
 }
 ```
+
+###[What are the diseases that have drugs with gene targets??](http://yasgui.org/short/S1g_GNujW)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX DiseaseClass: <http://purl.obolibrary.org/obo/NCIT_C2991>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R146>
+PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
+PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+SELECT DISTINCT ?disease_label ?disease
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?disease rdfs:subClassOf* DiseaseClass: .
+  ?disease rdfs:label ?disease_label .
+  ?therapy RegimenHasAcceptedUseForDisease: ?disease .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?protein GeneProductIsEncodedByGene: ?gene .
+  ?gene rdfs:label ?gene_label . 
+}
+```
+
+###[What genes are targeted by drugs used to treat breast cancer?](http://yasgui.org/short/rJ7cZ4_jb)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX BreastCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4872>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R146>
+PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
+PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
+SELECT DISTINCT ?gene_label
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?therapy RegimenHasAcceptedUseForDisease: BreastCarcinoma: .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?protein GeneProductIsEncodedByGene: ?gene .
+  ?gene rdfs:label ?gene_label .
+}
+```
+
+###[What genes are targeted by drugs used to treat prostate cancer?](http://yasgui.org/short/H1KJXVdsb)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R146>
+PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
+PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
+SELECT DISTINCT ?gene_label
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?protein GeneProductIsEncodedByGene: ?gene .
+  ?gene rdfs:label ?gene_label .
+}
+```
+
+###[What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/rkcSUV_sZ)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+SELECT DISTINCT ?component_label
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
+  ?therapy ChemotherapyRegimenHasComponent: ?component .
+  ?component rdfs:label ?component_label .
+}
+```
+
+###[what chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/rJF2rN_iW)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R146>
+PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
+PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
+SELECT DISTINCT ?chemical_label
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?chemical rdfs:label ?chemical_label .
+}
+```
+
+### [What are the targeted chemo regimen components used to treat prostate cancer, and what are their targets?](http://yasgui.org/short/SyipEEdoW)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R146>
+PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
+PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+SELECT DISTINCT ?chemical_label ?gene_label 
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?protein GeneProductIsEncodedByGene: ?gene .
+  ?chemical rdfs:label ?chemical_label .
+  ?gene rdfs:label ?gene_label . 
+}
+```
