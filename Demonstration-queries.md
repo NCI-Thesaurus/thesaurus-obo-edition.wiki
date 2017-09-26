@@ -255,7 +255,7 @@ VALUES ?property {
 ORDERBY ?diseaseLabel
 ```
 ## Drug-related queries
-### [What are the mappings between disease and chemo regimen drug targets (genes)?](http://yasgui.org/short/rJet6mdoW)
+### [What are the mappings between disease and chemo regimen drug targets (genes)?](http://yasgui.org/short/H1cHNB_ib)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX DiseaseClass: <http://purl.obolibrary.org/obo/NCIT_C2991>
@@ -272,7 +272,7 @@ WHERE {
   ?disease rdfs:label ?disease_label .
   ?therapy RegimenHasAcceptedUseForDisease: ?disease .
   ?therapy ChemotherapyRegimenHasComponent: ?chemical .
-  ?chemical ChemicalOrDrugAffectsGeneProduct | ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?chemical ChemicalOrDrugAffectsGeneProduct: | ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
   ?protein GeneProductIsEncodedByGene: ?gene .
   ?gene rdfs:label ?gene_label . 
 }
