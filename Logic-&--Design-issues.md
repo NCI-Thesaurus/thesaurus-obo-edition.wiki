@@ -37,7 +37,7 @@ The OBO Edition makefile pipeline includes a target which generates an [ontology
 Neuroblastoma SubClassOf (has_property some Malignant)
 ```
 
-The ontology also includes a disjointness axiom:
+`has_property` is a placeholder object property used only for this testing. The ontology also includes a disjointness axiom:
 
 ```turtle
 (has_property some Benign) DisjointWith (has_property some Malignant)
