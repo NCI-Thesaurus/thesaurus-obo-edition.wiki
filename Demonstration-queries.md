@@ -233,3 +233,24 @@ WHERE {
 ?disease rdfs:label ?disease_label .
 }
 ```
+### [What are all the known disease/biomarker mappings?](http://yasgui.org/short/rJ9Vl7OjZ)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX Gene_Product_Is_Biomarker_Of:  <http://purl.obolibrary.org/obo/NCIT_R47>
+PREFIX Gene_Is_Biomarker_Of:  <http://purl.obolibrary.org/obo/NCIT_R39>
+
+SELECT DISTINCT ?diseaseLabel ?pLabel ?geneOrProductLabel
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE {
+VALUES ?property {
+   Gene_Product_Is_Biomarker_Of:
+   Gene_Is_Biomarker_Of:
+  }
+?geneOrProduct ?property ?disease .
+?disease rdfs:label ?diseaseLabel .
+?property rdfs:label ?pLabel .
+?geneOrProduct rdfs:label ?geneOrProductLabel .
+}
+ORDERBY ?diseaseLabel
+```
