@@ -27,3 +27,18 @@ The downside to this is that these expressions are not supported by OWL EL and s
 Adenocarcinoma DisjointWith (Disease_Has_Abnormal_Cell some 'Malignant Squamous Cell')
 ```
  While these wouldn't support classification, they would provide some desired logical constraints.
+
+## Neoplastic Status annotations
+Many neoplasm terms within NCIt are annotated with a value for the [Neoplastic_Status](http://purl.obolibrary.org/obo/NCIT_P363) annotation property. Possible values are text literals such as "Benign", "Malignant", "Precancerous", "Uncertain Malignant Potential", and "Undetermined". Moving this information into logical axioms would better support consistency checking via a reasoner, since presumably a cancer cannot be both benign and malignant. It would also support compositional definitions based on neoplastic status.
+
+The OBO Edition makefile pipeline includes a target which generates an [ontology containing subclass axioms](http://purl.obolibrary.org/obo/ncit/ncit-benign-malignant.ttl) generated from these neoplastic status annotations, such as:
+
+```turtle
+Neuroblastoma SubClassOf (has_property some Malignant)
+```
+
+The ontology also includes a disjointness axiom:
+
+```turtle
+(has_property some Benign) DisjointWith (has_property some Malignant)
+```
