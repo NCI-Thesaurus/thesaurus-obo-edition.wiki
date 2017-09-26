@@ -233,7 +233,7 @@ WHERE {
 ?disease rdfs:label ?disease_label .
 }
 ```
-### [What are all the known disease/biomarker mappings?](http://yasgui.org/short/rJ9Vl7OjZ)
+### [What are the disease/biomarker mappings?](http://yasgui.org/short/rJ9Vl7OjZ)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Gene_Product_Is_Biomarker_Of:  <http://purl.obolibrary.org/obo/NCIT_R47>
@@ -253,4 +253,26 @@ VALUES ?property {
 ?geneOrProduct rdfs:label ?geneOrProductLabel .
 }
 ORDERBY ?diseaseLabel
+```
+### [What are the mappings between disease and chemo regimen drug targets (genes)?](http://yasgui.org/short/rJet6mdoW)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX DiseaseClass: <http://purl.obolibrary.org/obo/NCIT_C2991>
+PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
+PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R146>
+PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
+PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
+PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
+SELECT DISTINCT ?disease_label ?gene_label 
+FROM <http://purl.obolibrary.org/obo/ncit.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+WHERE { 
+  ?disease rdfs:subClassOf* DiseaseClass: .
+  ?disease rdfs:label ?disease_label .
+  ?therapy RegimenHasAcceptedUseForDisease: ?disease .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
+  ?protein GeneProductIsEncodedByGene: ?gene .
+  ?gene rdfs:label ?gene_label . 
+}
 ```
