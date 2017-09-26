@@ -10,7 +10,7 @@ For each release, the build pipeline produces a comparison of the neoplasm hiera
 which derives from an axiom in CL, not present in NCIt, which states:
 
 ```
-'chromatin cell' SubClassOf 'amine precursor uptake and decarboxylation cell'
+'chromaffin cell' SubClassOf 'amine precursor uptake and decarboxylation cell'
 ```
 
 In general the adoption of domain axioms from Uberon and Cell Ontology in place of current NCIt content seems to cause little or no disruption to the existing neoplasm hierarchy, and may uncover some missing classifications. Additional work remains to be done in integrating other overlapping domains, such as cellular components and biological process (from Gene Ontology).
