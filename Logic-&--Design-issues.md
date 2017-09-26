@@ -42,3 +42,5 @@ The ontology also includes a disjointness axiom:
 ```turtle
 (has_property some Benign) DisjointWith (has_property some Malignant)
 ```
+
+This ontology can be imported into the main ontology in order to check the satisfiability of NCIt classes when these axioms are included. Testing with the ELK reasoner within Protégé (using [this release](http://purl.obolibrary.org/obo/ncit/releases/2017-09-06/ncit.owl)) reveals 3741 unsatisfiable classes. This may indicate some logical inconsistencies in the assignment of `benign` and `malignant` status.
