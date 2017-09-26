@@ -4,7 +4,7 @@ NCIt includes sub-ontologies for many domains besides cancer: anatomical structu
 For each release, the build pipeline produces a comparison of the neoplasm hierarchy from the "standard" OBO edition and the "Plus" OBO edition. For [this release](http://purl.obolibrary.org/obo/ncit/releases/2017-09-06/ncit.owl), only one change in the neoplasm hierarchy results from the Uberon and CL integration, an addition of this axiom:
 
 ```
-<http://purl.obolibrary.org/obo/NCIT_C4216> SubClassOf <http://purl.obolibrary.org/obo/NCIT_C2879>
+'Sympathetic Paraganglioma' SubClassOf 'Neoplasm of the Diffuse Neuroendocrine System'
 ```
 
 ## "Excludes" properties
