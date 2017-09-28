@@ -40,7 +40,7 @@ Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Ade
 
 Demonstration axioms like these are available for both the [standard NCIt OBO Edition](http://purl.obolibrary.org/obo/ncit/ncit-negations.owl) and [NCIt Plus](http://purl.obolibrary.org/obo/ncit/ncit-plus-negations.owl).
 
-The downside to this is that these expressions are not fully supported by OWL EL and so couldn't be classified using ELK (NCIt is too large for more expressive OWL reasoners). However, ELK is able to identify resultant unsatisfiable classes in many cases. Disjointness axioms, which are supported by ELK, could additionally be added:
+The downside to this is that these expressions are not fully supported by OWL EL and so couldn't be classified using ELK (a fast OWL reasoner which can handle large ontologies like NCIt). However, ELK is able to identify resultant unsatisfiable classes in many cases. Disjointness axioms, which are supported by ELK, could additionally be added:
 
 ```
 Adenocarcinoma DisjointWith (Disease_Has_Abnormal_Cell some 'Malignant Squamous Cell')
