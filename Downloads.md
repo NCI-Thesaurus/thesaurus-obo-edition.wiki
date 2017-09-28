@@ -45,7 +45,7 @@ Converts *excludes* properties to logical negations; currently results in some u
 http://purl.obolibrary.org/obo/ncit/ncit-plus-negations.owl
 
 #### NCIt Benign vs. Malignant classification
-Converts `Neoplastic Status` annotation values to logical axioms, and enforces disjointness between benign and malignant neoplasms; currently results in some unsatisfiable classes.
+Converts `Neoplastic Status` annotation values to logical axioms, and enforces disjointness between benign and malignant neoplasms; currently results in some unsatisfiable classes. *Import this into NCIt to test.*
 
 http://purl.obolibrary.org/obo/ncit/ncit-benign-malignant.ttl
 
