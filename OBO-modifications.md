@@ -33,6 +33,7 @@ NCIT:C3208 NCIT:NHC0 "C3208" .
 Some annotation properties are replaced by their OBO counterparts:
 - DEFINITION (NCIT:P97) => [IAO:0000115](http://purl.obolibrary.org/obo/IAO_0000115)
 - FULL_SYN (NCIT:P90) => oboInOwl:hasExactSynonym
+- Concept_In_Subset (NCIT:A8) => oboInOwl:inSubset
 
 ### Obsoletion of role classes
 NCIt includes a hierarchy of classes under `NCI Thesaurus Role` with the same labels as the object properties in the ontology, yet with different IRIs. The presence of these terms confuses the Protégé user interface, making it difficult to use object properties in DL queries. In the NCIt OBO Edition these terms are deprecated and relabeled by prepending "obsolete ".
