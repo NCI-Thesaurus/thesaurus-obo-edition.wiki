@@ -26,7 +26,7 @@ Carcinoma and 'Glandular Cell Neoplasm' and (Disease_Has_Abnormal_Cell some 'Ade
 
 However, `Disease_Has_Abnormal_Cell some 'Adenocarcinoma Cell'` implies `Disease_Has_Abnormal_Cell some 'Malignant Epithelial Cell'`.
 
-The consequences of this design can be seen in [this graphstore query](http://yasgui.org/short/rkFIfy9u-) for diseases which both *have* and *exclude* `Malignant Epithelial Cell`. The classification hierarchy produced by "excludes" relations is the inverse of the desired hierarchy.
+The consequences of this design can be seen in [this graphstore query](http://yasgui.org/short/H1ZDbn5oZ) for diseases which both *have* and *exclude* `Malignant Epithelial Cell`. The classification hierarchy produced by "excludes" relations is the inverse of the desired hierarchy.
 
 A similar issue is seen with [modeling of absence in phenotype ontologies](https://github.com/obophenotype/upheno/wiki/Modeling-of-Absence). However this case seems like a more clear cut call for logical negation.
 
