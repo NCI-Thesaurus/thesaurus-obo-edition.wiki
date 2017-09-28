@@ -14,6 +14,11 @@ http://purl.obolibrary.org/obo/ncit/ncit-plus.owl
 
 http://purl.obolibrary.org/obo/ncit/ncit-plus-negations.owl (converts *excludes* properties to logical negations; currently results in some unsatisfiable classes)
 
+## Neoplasm Core
+This is a subset extracted from NCIt Plus using the [Syntactic Locality Module Extractor](http://owlcs.github.io/owlapi/apidocs_4/uk/ac/manchester/cs/owlapi/modularity/SyntacticLocalityModuleExtractor.html) BOT algorithm, with the [NCIt Neoplasm Core value set](https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/Neoplasm/About_Core.html) as a starting point. This includes about 1400 neoplasm concepts along with other terms and axioms related to those concepts via SLME.
+
+http://purl.obolibrary.org/obo/ncit/neoplasm-core.owl
+
 ## Subsets
 
 #### OncoTree slim
