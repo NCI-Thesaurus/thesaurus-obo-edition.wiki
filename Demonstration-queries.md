@@ -1,4 +1,4 @@
-This resource can be mined for interesting knowledge. Below are some examples, click on a question to run it in YASGUI:
+This page documents some demonstration queries which can be run against the NCIt OBO Edition graphstore. Each query can be run via the YASGUI SPARQL interface by following the link in the question:
 ## Find disease associations
 ### [What diseases are associated with Lymphedema?](http://yasgui.org/short/H1_9jX2KZ)
 ```sparql
