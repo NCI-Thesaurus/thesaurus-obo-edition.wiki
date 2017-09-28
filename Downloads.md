@@ -39,6 +39,11 @@ http://purl.obolibrary.org/obo/ncit/ncit-bridge-to-uberon.owl
 ## Logical tests
 Ontologies built to demonstrate consequences of certain axiom types within NCIt.
 
+#### NCIt OBO Edition with property negations
+Converts *excludes* properties to logical negations; currently results in some unsatisfiable classes.
+
+http://purl.obolibrary.org/obo/ncit/ncit-negations.owl
+
 #### NCIt Plus with property negations
 Converts *excludes* properties to logical negations; currently results in some unsatisfiable classes.
 
