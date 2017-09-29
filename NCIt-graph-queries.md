@@ -84,4 +84,4 @@ WHERE {
 
 **Graph IRI:** `https://data.monarchinitiative.org/ttl/ncbigene.ttl`
 
-These graphs provide RDF data aggregated from external sources by the [Monarch Initiative](https://monarchinitiative.org). They are included for the purposes of integrative queries from NCIt to other sources using OBO ontologies.
+These graphs provide RDF data aggregated from external sources by the [Monarch Initiative](https://monarchinitiative.org). They are included for the purposes of integrative queries from NCIt to other sources which use OBO ontologies.
