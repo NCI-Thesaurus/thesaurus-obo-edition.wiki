@@ -414,3 +414,29 @@ WHERE {
   }
 }
 ```
+
+## Queries bridging NCIt to external data sources via Uberon and Cell Ontology integration
+
+### [What genes are expressed in the primary anatomic site of a tumor (e.g. Salivary Gland Myoepithelial Tumor)?](http://yasgui.org/short/Hksfnrnsb)
+```sparql
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX Disease_Has_Normal_Cell_Origin: <http://purl.obolibrary.org/obo/NCIT_R104>
+PREFIX Disease_Has_Primary_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R101>
+PREFIX derives_from: <http://purl.obolibrary.org/obo/RO_0001000>
+PREFIX SalivaryGlandMyoepithelialTumor: <http://purl.obolibrary.org/obo/NCIT_C40393>
+PREFIX OBAN: <http://purl.org/oban/>
+PREFIX expressed_in: <http://purl.obolibrary.org/obo/RO_0002206>
+PREFIX part_of: <http://purl.obolibrary.org/obo/BFO_0000050>
+SELECT DISTINCT ?gene
+FROM <http://purl.obolibrary.org/obo/ncit-plus.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-plus-property-graph.ttl>
+FROM <https://data.monarchinitiative.org/ttl/bgee.ttl>
+WHERE { 
+  SalivaryGlandMyoepithelialTumor: Disease_Has_Primary_Anatomic_Site: ?site .
+  ?assoc OBAN:association_has_object ?specific_site .
+  ?specific_site (rdfs:subClassOf*)|(rdfs:subClassOf*/part_of:) ?site .
+  ?assoc OBAN:association_has_predicate expressed_in: .
+  ?assoc OBAN:association_has_subject ?gene .
+}
+LIMIT 200
+```
