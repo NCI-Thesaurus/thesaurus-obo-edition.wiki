@@ -363,9 +363,8 @@ WHERE {
 }
 ```
 
-### [What chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/H1__W0oib)
+### [What chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/r1hMU0osW)
 ```sparql
-
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
 PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
 PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
@@ -381,6 +380,9 @@ WHERE {
   ?therapy ChemotherapyRegimenHasComponent: ?chemical .
   ?chemical ChemicalOrDrugAffectsGeneProduct: | ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
   ?chemical rdfs:label ?chemical_label .
+  FILTER NOT EXISTS {
+    ?child rdfs:subClassOf ?chemical .
+  }
 }
 ```
 
