@@ -343,7 +343,7 @@ WHERE {
 }
 ```
 
-### [What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/rkcSUV_sZ)
+### [What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/Hy03BRjjZ)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
@@ -351,11 +351,15 @@ PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R12
 PREFIX RegimenHasAcceptedUseForDisease: <http://purl.obolibrary.org/obo/NCIT_R172>
 SELECT DISTINCT ?component_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
-FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE { 
   ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
   ?therapy ChemotherapyRegimenHasComponent: ?component .
   ?component rdfs:label ?component_label .
+  # Only get leaf terms:
+  FILTER NOT EXISTS {
+   ?child rdfs:subClassOf ?component .
+  }
 }
 ```
 
