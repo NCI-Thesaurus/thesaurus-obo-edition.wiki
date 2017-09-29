@@ -73,3 +73,15 @@ WHERE {
   ?disease rdfs:label ?label .
 }
 ```
+
+### External data
+
+**Graph IRI:** `https://data.monarchinitiative.org/ttl/reactome.ttl`
+
+**Graph IRI:** `https://data.monarchinitiative.org/ttl/coriell.ttl`
+
+**Graph IRI:** `https://data.monarchinitiative.org/ttl/bgee.ttl`
+
+**Graph IRI:** `https://data.monarchinitiative.org/ttl/ncbigene.ttl`
+
+These graphs provide RDF data aggregated from external sources by the [Monarch Initiative](https://monarchinitiative.org). They are included for the purposes of integrative queries from NCIt to other sources using OBO ontologies.
