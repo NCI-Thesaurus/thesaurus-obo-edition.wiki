@@ -386,7 +386,7 @@ WHERE {
 }
 ```
 
-### [What are the targeted chemo regimen components used to treat prostate cancer, and what are their targets?](http://yasgui.org/short/Bki2mCioZ)
+### [What are the targeted chemo regimen components used to treat prostate cancer, and what are their targets?](http://yasgui.org/short/BJk8wRoiZ)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
@@ -395,7 +395,7 @@ PREFIX ChemicalOrDrugAffectsGeneProduct: <http://purl.obolibrary.org/obo/NCIT_R1
 PREFIX ChemicalOrDrugIsMetabolizedByEnzyme: <http://purl.obolibrary.org/obo/NCIT_R122>
 PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
 PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
-SELECT DISTINCT ?chemical_label ?gene_label ?protein
+SELECT DISTINCT ?chemical_label ?gene_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
 FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
 WHERE { 
