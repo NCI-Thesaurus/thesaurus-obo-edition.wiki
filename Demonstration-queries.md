@@ -343,7 +343,7 @@ WHERE {
 }
 ```
 
-### [What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/Hy03BRjjZ)
+### [What chemo regimen components are used to treat prostate cancer?](http://yasgui.org/short/HJs0PRosW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
@@ -356,14 +356,14 @@ WHERE {
   ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
   ?therapy ChemotherapyRegimenHasComponent: ?component .
   ?component rdfs:label ?component_label .
-  # Only get leaf terms:
   FILTER NOT EXISTS {
-   ?child rdfs:subClassOf ?component .
+   ?therapy ChemotherapyRegimenHasComponent: ?component2 .
+   ?component2 rdfs:subClassOf+ ?component .
   }
 }
 ```
 
-### [What chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/r1hMU0osW)
+### [What chemo regimen components that are used to treat prostate cancer have gene targets?](http://yasgui.org/short/SJ0m_Aiib)
 ```sparql
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
 PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
@@ -381,7 +381,8 @@ WHERE {
   ?chemical ChemicalOrDrugAffectsGeneProduct: | ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
   ?chemical rdfs:label ?chemical_label .
   FILTER NOT EXISTS {
-    ?child rdfs:subClassOf ?chemical .
+    ?therapy ChemotherapyRegimenHasComponent: ?chemical2 .
+    ?chemical2 rdfs:subClassOf+ ?chemical .
   }
 }
 ```
