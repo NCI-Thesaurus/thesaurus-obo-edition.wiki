@@ -387,7 +387,7 @@ WHERE {
 }
 ```
 
-### [What are the targeted chemo regimen components used to treat prostate cancer, and what are their targets?](http://yasgui.org/short/BJk8wRoiZ)
+### [What are the targeted chemo regimen components used to treat prostate cancer, and what are their targets?](http://yasgui.org/short/rJ7Ngy2jW)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ProstateCarcinoma: <http://purl.obolibrary.org/obo/NCIT_C4863>
@@ -398,15 +398,19 @@ PREFIX GeneProductIsEncodedByGene: <http://purl.obolibrary.org/obo/NCIT_R54>
 PREFIX ChemotherapyRegimenHasComponent: <http://purl.obolibrary.org/obo/NCIT_R123>
 SELECT DISTINCT ?chemical_label ?gene_label
 FROM <http://purl.obolibrary.org/obo/ncit.owl>
-FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph.ttl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl>
 WHERE { 
-  GRAPH <http://purl.obolibrary.org/obo/ncit/ncit-property-graph-redundant.ttl> {
-    ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
-    ?therapy ChemotherapyRegimenHasComponent: ?chemical .
-  }
-  ?chemical (rdfs:subClassOf*/ChemicalOrDrugAffectsGeneProduct:) | (rdfs:subClassOf*/ChemicalOrDrugIsMetabolizedByEnzyme:) ?protein .
+  ?therapy RegimenHasAcceptedUseForDisease: ProstateCarcinoma: .
+  ?therapy ChemotherapyRegimenHasComponent: ?chemical .
+  ?chemical ChemicalOrDrugAffectsGeneProduct: | ChemicalOrDrugIsMetabolizedByEnzyme: ?protein .
   ?protein GeneProductIsEncodedByGene: ?gene .
   ?chemical rdfs:label ?chemical_label .
   ?gene rdfs:label ?gene_label . 
+  FILTER NOT EXISTS {
+    ?therapy ChemotherapyRegimenHasComponent: ?chemical2 .
+    ?chemical2 ChemicalOrDrugAffectsGeneProduct: | ChemicalOrDrugIsMetabolizedByEnzyme: ?protein2 .
+    ?protein2 GeneProductIsEncodedByGene: ?gene2 .
+    { ?chemical2 rdfs:subClassOf+ ?chemical . } UNION { ?gene2 rdfs:subClassOf+ ?gene . } 
+  }
 }
 ```
