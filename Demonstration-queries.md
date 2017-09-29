@@ -440,3 +440,27 @@ WHERE {
 }
 LIMIT 200
 ```
+
+### [Connect Neoplasm concepts to cell lines derived from their cell origin](http://yasgui.org/short/rkBvJ82j-)
+```sparql
+PREFIX Disease_Has_Normal_Cell_Origin: <http://purl.obolibrary.org/obo/NCIT_R104>
+PREFIX Disease_Has_Primary_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R101>
+PREFIX derives_from: <http://purl.obolibrary.org/obo/RO_0001000>
+PREFIX cancer: <http://purl.obolibrary.org/obo/NCIT_C40393>
+PREFIX OBAN: <http://purl.org/oban/>
+PREFIX expressed_in: <http://purl.obolibrary.org/obo/RO_0002206>
+PREFIX part_of: <http://purl.obolibrary.org/obo/BFO_0000050>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?disease_label ?cell_type_label ?cell_line
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-plus.owl>
+FROM <http://purl.obolibrary.org/obo/ncit/ncit-plus-property-graph.ttl>
+FROM <https://data.monarchinitiative.org/ttl/coriell.ttl>
+WHERE { 
+  ?cell_line derives_from:/rdfs:subClassOf* ?cell_type .
+  ?disease Disease_Has_Normal_Cell_Origin: ?cell_type .
+  ?disease rdfs:label ?disease_label .
+  ?cell_type rdfs:label ?cell_type_label .
+  FILTER(?cell_type != <http://purl.obolibrary.org/obo/CL_0000000>)
+}
+LIMIT 100
+```
