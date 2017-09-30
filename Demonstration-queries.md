@@ -446,7 +446,6 @@ LIMIT 200
 PREFIX Disease_Has_Normal_Cell_Origin: <http://purl.obolibrary.org/obo/NCIT_R104>
 PREFIX Disease_Has_Primary_Anatomic_Site: <http://purl.obolibrary.org/obo/NCIT_R101>
 PREFIX derives_from: <http://purl.obolibrary.org/obo/RO_0001000>
-PREFIX cancer: <http://purl.obolibrary.org/obo/NCIT_C40393>
 PREFIX OBAN: <http://purl.org/oban/>
 PREFIX expressed_in: <http://purl.obolibrary.org/obo/RO_0002206>
 PREFIX part_of: <http://purl.obolibrary.org/obo/BFO_0000050>
