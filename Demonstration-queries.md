@@ -417,7 +417,7 @@ WHERE {
 
 ## Queries bridging NCIt to external data sources via Uberon and Cell Ontology integration
 
-### [What genes are expressed in the primary anatomic site of a tumor (e.g. Salivary Gland Myoepithelial Tumor)?](http://yasgui.org/short/Hksfnrnsb)
+### [Find genes and their orthologs expressed in a given anatomical structure (e.g. primary anatomic site of a tumor, such as the salivary gland for a Salivary Gland Myoepithelial Tumor)?](http://yasgui.org/short/Hksfnrnsb)
 ```sparql
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX Disease_Has_Normal_Cell_Origin: <http://purl.obolibrary.org/obo/NCIT_R104>
