@@ -46,7 +46,7 @@ The downside to this is that these expressions are not fully supported by OWL EL
 Adenocarcinoma DisjointWith (Disease_Has_Abnormal_Cell some 'Malignant Squamous Cell')
 ```
 
-While these wouldn't support classification, they would provide some desired logical constraints. The new [Sequoia reasoner](https://www.cs.ox.ac.uk/isg/tools/Sequoia/), which support almost all of OWL DL, may be able to fully classify an NCIt containing these negations. However, that reasoner isn't yet available in a release easily integrated into other software.
+While these wouldn't support classification, they would provide some desired logical constraints. The new [Sequoia reasoner](https://www.cs.ox.ac.uk/isg/tools/Sequoia/), which supports almost all of OWL DL, may be able to fully classify an NCIt containing these negations. However, that reasoner isn't yet available in a release easily integrated into other software.
 
 ## Neoplastic Status annotations
 Many neoplasm terms within NCIt are annotated with a value for the [Neoplastic_Status](http://purl.obolibrary.org/obo/NCIT_P363) annotation property. Possible values are text literals such as "Benign", "Malignant", "Precancerous", "Uncertain Malignant Potential", and "Undetermined". Moving this information into logical axioms would better support consistency checking via a reasoner, since presumably a cancer cannot be both benign and malignant. It would also support compositional definitions based on neoplastic status.
